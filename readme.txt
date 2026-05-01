@@ -1,6 +1,12 @@
-create an http server using only node js core modules server must run on port 2000and support the follwing rotues 
-get/updateuser append a new visitor entry with the current time smaping tule digitals.log 
-get/savelog read and return tha fullcontent of visitors.log
-copu the conent of visiotrs.log into a new file called backup.log 
-get/clearlog clear the contents of visitors.log
-get/serverinfo return systeminfo in json format 
+Create an HTTP server using only Node.js core modules. The server must run on port 2000 and support the following routes:
+
+GET /updateuser
+Append a new visitor entry with the current timestamp to visitors.log.
+GET /savelog
+Read and return the full content of visitors.log.
+Copy Log File
+Copy the contents of visitors.log into a new file called backup.log.
+GET /clearlog
+Clear all contents of visitors.log.
+GET /serverinfo
+Return system information in JSON format.
